@@ -86,7 +86,6 @@ function Hero({ onNavigate }) {
             {/* REPLACE WITH MY PHOTO: /my-photo.png */}
             <img
               src="/my-photo.png"
-              alt="Portrait of Alex Morgan"
               className="aspect-[4/5] w-full rounded-2xl"
               style={{ objectFit: "cover", objectPosition: "top" }}
             />
