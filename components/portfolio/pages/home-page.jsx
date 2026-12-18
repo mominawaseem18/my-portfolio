@@ -85,7 +85,7 @@ function Hero({ onNavigate }) {
           <div className="overflow-hidden rounded-2xl border border-line bg-soft">
             {/* REPLACE WITH MY PHOTO: /my-photo.png */}
             <img
-              src="/my-photo.png"
+              src="my-photo.png"
               className="aspect-[4/5] w-full rounded-2xl"
               style={{ objectFit: "cover", objectPosition: "top" }}
             />
